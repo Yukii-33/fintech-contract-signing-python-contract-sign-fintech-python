@@ -1,0 +1,19 @@
+# fintech-contract-signing-python-contract-sign-fintech-python
+
+> A typed Python service that signs fintech contracts, stores the signed PDF, and issues an expiring link.
+
+## What this repository proves
+
+User outcome: A compact reference for a risk-gated server-side PDF signing workflow.
+Use case: fintech contract signing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.pdf.sign`
+
+Infrai capabilities used: storage.bucket.create, pdf.sign, storage.object.put, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_contract_signing.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
